@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101713">
+<title>Rack Room — Online 8-Ball</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell">
+<header><a class="brand" href="/"><span class="eight">8</span><span><b>RACK ROOM</b><small>ONLINE 8-BALL</small></span></a><div class="net"><i id="netDot"></i><span id="net">NOT CONNECTED</span></div></header>
+<section id="lobby" class="lobby"><div class="intro"><p class="eyebrow">TWO PLAYERS. ONE TABLE.</p><h1>BREAK THE RACK.<br><em>OWN THE TABLE.</em></h1><p class="sub">Challenge a friend to a private game of 8-ball. Create a room, send the code, and take your shot.</p></div>
+<div class="panel"><label for="roomInput">ROOM CODE</label><input id="roomInput" maxlength="6" placeholder="ABC123" autocomplete="off" spellcheck="false"><div class="actions"><button id="create" class="primary">CREATE ROOM</button><button id="join" class="secondary">JOIN ROOM</button></div><p id="lobbyMsg">Private rooms · 2 players · no account in-game</p></div></section>
+<section id="game" class="game hidden"><div class="gameHead"><div><p class="eyebrow">LIVE MATCH</p><h2>8 BALL <em>POOL</em></h2></div><div class="roomTag">ROOM <b id="roomCode">------</b><button id="copy">COPY</button></div></div>
+<div class="score"><div class="player active" id="player1"><i></i><span><b>You · Player 1</b><small id="type1">OPEN TABLE</small></span></div><strong id="turnText">WAITING FOR OPPONENT</strong><div class="player" id="player2"><i></i><span><b>Player 2</b><small id="type2">NOT CONNECTED</small></span></div></div>
+<div class="tableFrame"><canvas id="table" width="1000" height="560" aria-label="Interactive pool table"></canvas></div>
+<div class="controls"><p id="hint">Share the room code. Aim from the cue ball, pull back, and release to shoot.</p><div class="power"><label>POWER</label><div><span id="powerFill"></span></div></div><button id="rematch" class="secondary">NEW MATCH</button></div>
+<p class="help">AIM: drag backwards from the cue ball · RELEASE: shoot · The room creator simulates the match</p></section>
+<footer><span>RACK ROOM / 8-BALL</span><span>PLAY FAIR. CALL YOUR SHOTS.</span></footer></main><script src="client.js"></script></body></html>
